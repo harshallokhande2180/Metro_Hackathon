@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Build outputs
+backend/dist/
+frontend/dist/
+*.tsbuildinfo
+
+# Local SQLite database & OCR cache
+backend/data/
+*.db
+*.db-shm
+*.db-wal
+backend/eng.traineddata
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# OS / IDE / Agent runtime files
+.DS_Store
+Thumbs.db
+.vscode/
+.github/
